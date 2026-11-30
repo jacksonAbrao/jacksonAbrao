@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Jackson Abrão — Flutter Developer">
+  <rect width="1000" height="260" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="999" height="259" rx="13.5" fill="none" stroke="#30363d"/>
+  <text x="48" y="104" font-family="Helvetica Neue, Arial, sans-serif" font-size="76" font-weight="800" fill="#f0f6fc" letter-spacing="-2">JACKSON</text>
+  <rect x="48" y="118" width="64" height="4" fill="#7c5cff"/>
+  <text x="48" y="190" font-family="Helvetica Neue, Arial, sans-serif" font-size="76" font-weight="800" fill="none" stroke="#f0f6fc" stroke-width="2" letter-spacing="-2">ABRÃO</text>
+  <text x="52" y="228" font-family="Menlo, Consolas, monospace" font-size="15" fill="#8b949e"><tspan fill="#7c5cff">◆</tspan> Flutter Developer  /  Mobile · Fintech  /  Clean Architecture</text>
+  <g transform="translate(760,34)" fill="none" stroke="#f0f6fc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="30" y="0" width="118" height="192" rx="22"/>
+    <line x1="72" y1="14" x2="106" y2="14"/>
+    <circle cx="89" cy="96" r="30" stroke="#7c5cff"/>
+    <path d="M70 96 L89 76 L108 96 L89 116 Z" stroke="#7c5cff"/>
+    <line x1="56" y1="160" x2="122" y2="160"/>
+  </g>
+</svg>
